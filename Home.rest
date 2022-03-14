@@ -1,0 +1,21 @@
+Welcome to the Easy-Debug wiki!
+
+Easy Debug is starting always with ( echo off ) 
+and the second one#2 is ( color a ) the last one is ( set/p reply= ).
+
+echo off : closing the extra text's.
+
+color a : Changing the text's color.
+
+set/p reply= : addinga reply of a question.
+
+Tutorial like!
+
+echo off
+
+color a
+
+Hi
+set/p reply=
+
+...
